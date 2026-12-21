@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- PRAGNIX central configuration. Public file: never put keys or passwords here.
+     Raise configVersion on every change. The app ignores a copy with a lower
+     configVersion than one it has already read. -->
+<appConfig>
+  <applicationId>com.njdigitallabs.pragnix</applicationId>
+  <configVersion>1</configVersion>
+
+  <latestVersion>1.0.0</latestVersion>
+  <minimumVersion>1.0.0</minimumVersion>
+  <!-- unpublished | testing | published -->
+  <playStoreStatus>testing</playStoreStatus>
+
+  <update>
+    <updateAvailable>false</updateAvailable>
+    <!-- Blocks versions older than latestVersion. Only for genuinely required updates. -->
+    <forceUpdate>false</forceUpdate>
+    <updateMessage>A new version of PRAGNIX is available.</updateMessage>
+    <updateUrl>https://play.google.com/store/apps/details?id=com.njdigitallabs.pragnix</updateUrl>
+  </update>
+
+  <!-- true pauses Daily Challenge only; regular levels always work. -->
+  <maintenanceMode>false</maintenanceMode>
+  <maintenanceMessage>Daily Challenge is paused for maintenance. Please try again later.</maintenanceMessage>
+
+  <content>
+    <contentVersion>1</contentVersion>
+    <currentPack>2026-12</currentPack>
+    <!-- Block Fit Daily Challenge. Each game has its own folder under /levels/. -->
+    <manifestUrl>https://njdigitallabs.github.io/levels/blockfit/manifest.json</manifestUrl>
+  </content>
+
+  <ads>
+    <adsEnabled>true</adsEnabled>
+    <!-- disabled | test | live. live also needs a release build, real ad IDs in the app and appReadiness ready. -->
+    <adsMode>test</adsMode>
+    <!-- pending | ready -->
+    <appReadiness>pending</appReadiness>
+  </ads>
+</appConfig>
