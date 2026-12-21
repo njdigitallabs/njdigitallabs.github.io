@@ -1,0 +1,38 @@
+# njdigitallabs.github.io
+
+Public website of **NJ Digital Labs**, served by GitHub Pages at
+https://njdigitallabs.github.io.
+
+NJ Digital Labs makes small apps and games. Contact: njdigitallabs@gmail.com
+
+## Pages
+
+| File | What it is |
+|---|---|
+| `index.html` | Company home page and app list |
+| `privacy-pragnix.html` | Privacy policy for Pragnix: Logic Puzzles |
+| `terms-pragnix.html` | Terms of service for Pragnix: Logic Puzzles |
+| `styles.css` | Shared styles |
+| `.nojekyll` | Tells GitHub Pages to serve the files as they are |
+
+## Files used by the apps
+
+| File | What it is |
+|---|---|
+| `app-ads.txt` | Authorised ad sellers for the company's apps (IAB standard file) |
+| `config/app-config.xml` | Central settings read by the Pragnix app: latest and minimum version, update notices, maintenance switch, content version, ad mode |
+| `levels/blockfit/manifest.json`, `manifest.sig`, `*.enc` | Daily Challenge puzzle packs for Pragnix's Block Fit game |
+
+The puzzle packs and their manifest are signed. Do not edit them by hand: any
+change makes the app refuse them. They are produced and replaced only by the
+app's publishing tools.
+
+## Rules for this repository
+
+- Everything here is public. Never add passwords, keys, tokens, personal names,
+  personal addresses or phone numbers.
+- Commits are made as NJ Digital Labs.
+- When `config/app-config.xml` changes, raise its `configVersion`.
+- Keep the privacy policy and terms in line with what the apps actually do.
+
+&copy; NJ Digital Labs
