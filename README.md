@@ -13,6 +13,7 @@ NJ Digital Labs makes small apps and games. Contact: njdigitallabs@gmail.com
 | `privacy-pragnix.html` | Privacy policy for Pragnix: Logic Puzzles |
 | `terms-pragnix.html` | Terms of service for Pragnix: Logic Puzzles |
 | `styles.css` | Shared styles |
+| `favicon.ico`, `apple-touch-icon.png` | NJ Digital Labs icon for browser tabs and phone home screens |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
 ## Files used by the apps
