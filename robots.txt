@@ -1,0 +1,8 @@
+# NJ Digital Labs website
+User-agent: *
+Allow: /
+# Files read by the apps, not pages for people
+Disallow: /config/
+Disallow: /levels/
+
+Sitemap: https://njdigitallabs.github.io/sitemap.xml

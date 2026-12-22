@@ -14,6 +14,9 @@ NJ Digital Labs makes small apps and games. Contact: njdigitallabs@gmail.com
 | `terms-pragnix.html` | Terms of service for Pragnix: Logic Puzzles |
 | `styles.css` | Shared styles |
 | `favicon.ico`, `apple-touch-icon.png` | NJ Digital Labs icon for browser tabs and phone home screens |
+| `og-image.png`, `logo-512.png` | Share preview image and logo used by search engines and link previews |
+| `robots.txt`, `sitemap.xml` | Search engine rules and page list (app files under `config/` and `levels/` are kept out of search) |
+| `404.html` | Page shown for a wrong address (not indexed) |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
 ## Files used by the apps
@@ -32,6 +35,9 @@ app's publishing tools.
 
 - Everything here is public. Never add passwords, keys, tokens, personal names,
   personal addresses or phone numbers.
+- No analytics, trackers, cookies, external fonts or third-party scripts. The site
+  loads only its own files, so visitors are not tracked.
+- When a page is added or changed, add or update it in `sitemap.xml`.
 - Commits are made as NJ Digital Labs.
 - When `config/app-config.xml` changes, raise its `configVersion`.
 - Keep the privacy policy and terms in line with what the apps actually do.
