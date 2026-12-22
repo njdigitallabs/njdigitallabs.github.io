@@ -43,21 +43,40 @@ section { padding: 48px 0; }
 .label { text-transform: uppercase; letter-spacing: 1.5px; font-size: 12px; color: var(--muted); margin: 0 0 8px; }
 h2 { font-size: 28px; margin: 0 0 24px; }
 
-.project {
-  display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: center;
-  background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 32px;
-}
-.board {
-  width: 220px; height: 220px; border-radius: 14px; background: #0b0e17; padding: 8px;
-  display: grid; grid-template-columns: repeat(10, 1fr); grid-template-rows: repeat(10, 1fr); gap: 3px;
-}
-.board b { border-radius: 4px; }
+.project { background: var(--panel); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+.project-art { display: block; width: 100%; height: auto; }
+.project-text { padding: 32px; }
 .project h3 { font-size: 24px; margin: 0 0 8px; }
 .project p { color: var(--muted); margin: 0 0 16px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .chip { font-size: 13px; padding: 4px 10px; border-radius: 20px; background: #232a40; color: var(--muted); }
 .status { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--sun); }
 .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--sun); }
+
+/* App screenshots: five side by side, a sideways scroll on small screens. */
+.shots { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; padding: 0 32px 32px; }
+.shots figure { margin: 0; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); }
+.shots a { display: block; border-radius: 18px; cursor: zoom-in; transition: transform 0.15s; }
+.shots a:hover { transform: translateY(-4px); }
+.shots a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.shots figcaption { margin-top: 10px; text-align: center; font-size: 14px; color: var(--muted); }
+
+/* Full-size screenshot popup (gallery.js). */
+.viewing { overflow: hidden; }
+.viewer { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: none; color: var(--text); }
+.viewer[open] { display: grid; place-items: center; }
+.viewer::backdrop { background: #070912e6; }
+.viewer figure { margin: 0; text-align: center; }
+.viewer img { display: block; width: auto; height: auto; max-width: calc(100vw - 48px); max-height: calc(100vh - 96px); max-height: calc(100dvh - 96px); border-radius: 22px; background: center / 100% 100% no-repeat; }
+.viewer figcaption { margin-top: 12px; font-size: 15px; color: var(--muted); }
+.viewer-btn { position: absolute; width: 48px; height: 48px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--panel); color: var(--text); font-size: 26px; line-height: 1; cursor: pointer; }
+.viewer-btn:hover { background: #232a40; }
+.viewer-btn:focus-visible { outline: 3px solid var(--blue); }
+.viewer .close { top: 16px; right: 16px; font-size: 18px; }
+.viewer .prev, .viewer .next { top: calc(50% - 24px); }
+.viewer .prev { left: max(12px, calc(50% - 340px)); }
+.viewer .next { right: max(12px, calc(50% - 340px)); }
 
 .soon { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
 .soon div {
@@ -79,8 +98,12 @@ footer a { color: var(--muted); }
 .doc .meta { color: var(--muted); margin-bottom: 24px; }
 
 @media (max-width: 680px) {
-  .project { grid-template-columns: 1fr; padding: 24px; }
-  .board { width: 100%; height: auto; aspect-ratio: 1; max-width: 260px; }
+  .project-text { padding: 24px; }
   nav a { margin-left: 14px; }
   .hero { padding: 64px 0 40px; }
+}
+
+@media (max-width: 800px) {
+  .shots { grid-template-columns: repeat(5, 200px); overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 0 24px; padding: 0 24px 20px; }
+  .shots figure { scroll-snap-align: start; }
 }
