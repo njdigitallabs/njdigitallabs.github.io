@@ -38,6 +38,8 @@ app's publishing tools.
 - No analytics, trackers, cookies, external fonts or third-party scripts. The site
   loads only its own files, so visitors are not tracked.
 - When a page is added or changed, add or update it in `sitemap.xml`.
+- Keep the `google-site-verification` meta tag in `index.html`: it keeps the site
+  verified in Google Search Console (it loads nothing and tracks no one).
 - Commits are made as NJ Digital Labs.
 - When `config/app-config.xml` changes, raise its `configVersion`.
 - Keep the privacy policy and terms in line with what the apps actually do.
