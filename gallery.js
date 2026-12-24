@@ -15,11 +15,13 @@
   const img = box.querySelector("img");
   const caption = box.querySelector("figcaption");
   let at = 0;
+  let opener = null;
 
   function show(i) {
     at = (i + links.length) % links.length;
-    const small = links[at].querySelector("img");
-    img.src = links[at].href;
+    const dark = document.documentElement.dataset.theme === "dark";
+    const small = links[at].querySelector(dark ? ".when-dark" : ".when-light");
+    img.src = dark ? links[at].dataset.dark : links[at].href;
     img.alt = small.alt;
     // The small picture shows until the large one has loaded.
     img.style.backgroundImage = `url("${small.currentSrc || small.src}")`;
@@ -31,13 +33,14 @@
       if (e.ctrlKey || e.metaKey || e.shiftKey) return; // open in a new tab as usual
       e.preventDefault();
       show(i);
+      opener = a;
       box.showModal();
       document.documentElement.classList.add("viewing");
     })
   );
   box.addEventListener("close", () => {
     document.documentElement.classList.remove("viewing");
-    links[at].focus({ preventScroll: true });
+    opener.focus({ preventScroll: true });
   });
   box.querySelector(".prev").onclick = () => show(at - 1);
   box.querySelector(".next").onclick = () => show(at + 1);

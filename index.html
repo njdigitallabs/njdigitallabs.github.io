@@ -5,14 +5,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NJ Digital Labs | Pragnix: Logic Puzzles for Android</title>
-  <meta name="description" content="NJ Digital Labs makes simple, thoughtful Android apps and games. Pragnix: Logic Puzzles brings Block Fit, a hard Daily Challenge and levels that play offline." />
+  <meta name="description" content="Pragnix is a logic puzzle app for Android. Block Fit has 45 offline levels and an online Daily Challenge. Coming soon to Google Play." />
   <link rel="canonical" href="https://njdigitallabs.github.io/" />
-  <meta name="theme-color" content="#0f1320" />
+  <meta name="theme-color" content="#f5f7fd" />
   <meta name="google-site-verification" content="XosebqtHZJc0sk4Y4uc-AIOHdBHZC0Au-sa64ZuYqRk" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="NJ Digital Labs" />
   <meta property="og:title" content="Pragnix: Logic Puzzles by NJ Digital Labs" />
-  <meta property="og:description" content="Fit nine blocks onto a 10x10 board around fixed blockers. One answer per challenge, Beginner to Advanced, plus a hard Daily Challenge." />
+  <meta property="og:description" content="Pragnix is a logic puzzle app for Android. Block Fit has 45 offline levels and an online Daily Challenge. Coming soon to Google Play." />
   <meta property="og:url" content="https://njdigitallabs.github.io/" />
   <meta property="og:image" content="https://njdigitallabs.github.io/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -52,101 +52,126 @@
   </script>
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <script src="site.js"></script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <div class="wrap">
       <a class="brand" href="index.html" aria-label="NJ Digital Labs">
-        <span class="mark" aria-hidden="true"><i style="background:#4c8fe8"></i><i style="background:#f6c453"></i><i style="background:#ef7b5a"></i><i style="background:#2b2d33"></i></span>
+        <svg class="mark" viewBox="0 0 144 144" width="34" height="34" aria-hidden="true"><rect x="1" y="1" width="142" height="142" rx="32" fill="#1d2232" stroke="#4a5478" stroke-width="2"/><path d="M31 98V46L72 98V46" fill="none" stroke="#eef1f8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M113 46V79C113 91 107 98 97 98C93 98 89 97 86 94" fill="none" stroke="#4c8fe8" stroke-width="11" stroke-linecap="round"/></svg>
         <span class="letters" aria-hidden="true"><span><i class="c1" style="--i:0">N</i><i class="c2" style="--i:1">J</i></span> <span><i class="c3" style="--i:2">D</i><i class="c4" style="--i:3">i</i><i class="c5" style="--i:4">g</i><i class="c1" style="--i:5">i</i><i class="c2" style="--i:6">t</i><i class="c3" style="--i:7">a</i><i class="c4" style="--i:8">l</i></span> <span><i class="c5" style="--i:9">L</i><i class="c1" style="--i:10">a</i><i class="c2" style="--i:11">b</i><i class="c3" style="--i:12">s</i></span></span>
       </a>
       <nav>
-        <a href="#apps">Apps</a>
-        <a href="#soon">Coming soon</a>
+        <a href="#pragnix">Pragnix</a>
+        <a href="#games">Games</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <div class="wrap hero">
-      <h1>Small apps.<br /><span>Well made.</span></h1>
-      <p>NJ Digital Labs builds next-gen, simple, thoughtful apps and games for Android. We are just getting started.</p>
+  <main id="main">
+    <div class="hero" id="pragnix">
+      <div class="wrap">
+        <div class="hero-text">
+          <p class="company">NJ Digital Labs builds next-gen, simple, thoughtful apps and games for Android. We are just getting started.</p>
+          <h1>Pragnix <span>Logic Puzzles</span></h1>
+          <p>Our first app is a puzzle app and we will keep adding new games in it. No account needed to play.</p>
+          <div class="stores">
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.njdigitallabs.pragnix" target="_blank" rel="noopener noreferrer" data-popup="android">
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M12 7.5v6M9.4 11.2 12 13.8l2.6-2.6M9.5 17h5"/></svg>
+              <span><small>Coming soon on</small> <b>Google Play</b></span>
+            </a>
+            <button class="store" type="button" data-popup="iphone" hidden>
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg>
+              <span><small>For iPhone</small> <b>App Store</b></span>
+            </button>
+          </div>
+          <p class="more"><a href="#games">See the games</a></p>
+        </div>
+        <div class="stage">
+          <img class="back when-light" src="images/pragnix-levels-light.webp" width="480" height="960" loading="lazy" alt="" />
+          <img class="front when-light" src="images/pragnix-play-light.webp" width="480" height="960" loading="lazy" alt="Pragnix on a phone: a Block Fit board with three blocks left to place" />
+          <img class="back when-dark" src="images/pragnix-levels.webp" width="480" height="960" loading="lazy" alt="" />
+          <img class="front when-dark" src="images/pragnix-play.webp" width="480" height="960" loading="lazy" alt="Pragnix on a phone: a Block Fit board with three blocks left to place" />
+        </div>
+      </div>
     </div>
 
-    <section id="apps">
+    <section id="games">
       <div class="wrap">
-        <p class="label">Our apps</p>
-        <h2>Pragnix: Logic Puzzles</h2>
-        <div class="project">
-          <img class="project-art" src="images/pragnix-block-fit-1600.webp" srcset="images/pragnix-block-fit-800.webp 800w, images/pragnix-block-fit-1600.webp 1600w" sizes="(max-width: 1040px) 100vw, 992px" width="1600" height="900" alt="Pragnix: a Block Fit board with coloured blocks and two blocks left to place" />
-          <div class="project-text">
-            <h3>Block Fit and more</h3>
-            <p>A pack of logic puzzles. In Block Fit, you fit nine square and rectangular blocks onto a 10x10 board around fixed dark blockers until no gap is left. Every challenge has exactly one answer.</p>
-            <div class="chips">
-              <span class="chip">Android</span>
-              <span class="chip">Beginner to Advanced</span>
-              <span class="chip">New puzzles every month</span>
-              <span class="chip">Levels play offline</span>
+        <h2>Games inside Pragnix</h2>
+        <div class="games">
+          <article class="game">
+            <div class="game-art blue"><img src="images/block-fit.svg" width="400" height="400" loading="lazy" alt="Block Fit: coloured blocks on a dotted board, two places still empty" /></div>
+            <div class="game-text">
+              <p class="tag">In the first release</p>
+              <h3>Block Fit</h3>
+              <p>You get nine blocks and one board. Fit them all and leave no gap. Looks easy but each level has only one answer.</p>
+              <ul><li>45 levels, you can play them offline</li><li>New Daily Challenge every day, needs internet</li></ul>
             </div>
-            <span class="status">Coming soon to Google Play</span>
-            <p style="margin-top:14px"><a href="privacy-pragnix.html">Pragnix privacy policy</a> · <a href="terms-pragnix.html">Terms of service</a></p>
-          </div>
-          <div class="shots" role="group" aria-label="Screenshots of Pragnix">
-            <figure>
-              <a href="images/pragnix-play-full.webp"><img src="images/pragnix-play.webp" width="480" height="960" loading="lazy" alt="Block Fit board partly filled with coloured blocks, three blocks left to place" /></a>
-              <figcaption>Fit the blocks</figcaption>
-            </figure>
-            <figure>
-              <a href="images/pragnix-win-full.webp"><img src="images/pragnix-win.webp" width="480" height="960" loading="lazy" alt="Win screen with three stars, the time and points earned" /></a>
-              <figcaption>Earn up to three stars</figcaption>
-            </figure>
-            <figure>
-              <a href="images/pragnix-levels-full.webp"><img src="images/pragnix-levels.webp" width="480" height="960" loading="lazy" alt="Level list with difficulty tabs and star ratings" /></a>
-              <figcaption>Three difficulties</figcaption>
-            </figure>
-            <figure>
-              <a href="images/pragnix-daily-full.webp"><img src="images/pragnix-daily.webp" width="480" height="960" loading="lazy" alt="Daily Challenge screen for Block Fit" /></a>
-              <figcaption>A new challenge every day</figcaption>
-            </figure>
-            <figure>
-              <a href="images/pragnix-stats-full.webp"><img src="images/pragnix-stats.webp" width="480" height="960" loading="lazy" alt="Statistics with points, stars and best times" /></a>
-              <figcaption>Follow your progress</figcaption>
-            </figure>
-          </div>
+          </article>
+          <article class="game">
+            <div class="game-art violet"><img src="images/shape-fit.svg" width="400" height="400" loading="lazy" alt="Shape Fit: six different shapes fitted together into a square" /></div>
+            <div class="game-text">
+              <p class="tag later">Under development</p>
+              <h3>Shape Fit</h3>
+              <p>Turn the shapes, flip them and fill the full board. Any way you fill it, you win. We are still working on this one.</p>
+              <ul><li>Four board sizes</li><li>Free Play on an empty board</li></ul>
+              <p class="when">Expected in March 2027</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="soon">
-      <div class="wrap">
-        <p class="label">On the way</p>
-        <h2>More things coming soon</h2>
-        <article class="next-game">
-          <img src="images/shape-fit.svg" width="132" height="132" loading="lazy" alt="Six Shape Fit pieces in different colours fitted together into a square" />
-          <div>
-            <h3>Shape Fit</h3>
-            <p>The next game inside Pragnix. Turn and flip eight different shapes until they fill the whole board, or play freely on a blank one.</p>
-            <span class="status">Under development. Expected in February 2027 or later.</span>
-          </div>
-        </article>
-        <div class="soon">
-          <div><h4>New puzzle types</h4><p>More logic games join Pragnix in monthly updates.</p></div>
-          <div><h4>More games</h4><p>New games are being designed in the lab.</p></div>
-          <div><h4>Useful apps</h4><p>Simple tools that do one job well.</p></div>
+    <section id="look">
+      <div class="wrap look">
+        <div>
+          <h2>See Block Fit</h2>
+          <p>These are real screens from the app. Tap one to see it big.</p>
+          <p class="links">The app is free and has ads. Here is our <a href="privacy-pragnix.html">privacy policy</a> and <a href="terms-pragnix.html">terms of service</a>.</p>
+        </div>
+        <div class="shots" role="group" aria-label="Screenshots of Pragnix">
+          <figure>
+            <a href="images/pragnix-play-light-full.webp" data-dark="images/pragnix-play-full.webp"><img class="when-light" src="images/pragnix-play-light.webp" width="480" height="960" loading="lazy" alt="Block Fit board partly filled with coloured blocks, three blocks left to place" /><img class="when-dark" src="images/pragnix-play.webp" width="480" height="960" loading="lazy" alt="Block Fit board partly filled with coloured blocks, three blocks left to place" /></a>
+            <figcaption>Playing a level</figcaption>
+          </figure>
+          <figure>
+            <a href="images/pragnix-win-light-full.webp" data-dark="images/pragnix-win-full.webp"><img class="when-light" src="images/pragnix-win-light.webp" width="480" height="960" loading="lazy" alt="Win screen with three stars, the time and points earned" /><img class="when-dark" src="images/pragnix-win.webp" width="480" height="960" loading="lazy" alt="Win screen with three stars, the time and points earned" /></a>
+            <figcaption>Level done</figcaption>
+          </figure>
+          <figure>
+            <a href="images/pragnix-levels-light-full.webp" data-dark="images/pragnix-levels-full.webp"><img class="when-light" src="images/pragnix-levels-light.webp" width="480" height="960" loading="lazy" alt="Level list with difficulty tabs and star ratings" /><img class="when-dark" src="images/pragnix-levels.webp" width="480" height="960" loading="lazy" alt="Level list with difficulty tabs and star ratings" /></a>
+            <figcaption>All levels</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
     <section id="contact">
       <div class="wrap">
-        <p class="label">Contact</p>
-        <h2>Say hello</h2>
-        
-        <p>Questions, feedback or ideas: <a href="mailto:njdigitallabs@gmail.com">njdigitallabs@gmail.com</a></p>
+        <div class="hello">
+          <div>
+            <h2>Say hello</h2>
+            <p>Found a bug or have a puzzle idea? Send us an email.</p>
+            <p class="small">No cookies and no trackers on this website.</p>
+          </div>
+          <a class="button" href="mailto:njdigitallabs@gmail.com">njdigitallabs@gmail.com</a>
+        </div>
       </div>
     </section>
+    <dialog class="note" id="android" aria-labelledby="android-title">
+      <h2 id="android-title">Coming in January 2027</h2>
+      <p>Pragnix is under evaluation right now and we are preparing the release. Expected in January 2027.</p>
+      <form method="dialog"><button class="button">OK</button></form>
+    </dialog>
+    <dialog class="note" id="iphone" aria-labelledby="iphone-title">
+      <h2 id="iphone-title">Not planned yet</h2>
+      <p>We are making the Android app first. The iPhone version is not planned yet.</p>
+      <form method="dialog"><button class="button">OK</button></form>
+    </dialog>
   </main>
 
   <footer>
