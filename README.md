@@ -18,7 +18,7 @@ NJ Digital Labs makes small apps and games. Contact: njdigitallabs@gmail.com
 | `gallery.js` | Opens the app screenshots full size in a popup (our own script, no tracking) |
 | `favicon.ico`, `apple-touch-icon.png` | NJ Digital Labs icon for browser tabs and phone home screens |
 | `og-image.png`, `logo-512.png` | Share preview image and logo used by search engines and link previews |
-| `images/` | Pragnix picture (two sizes), app screenshots and the Shape Fit logo for the home page |
+| `images/` | Pragnix picture (two sizes), screenshots of Block Fit, the Daily Challenge and Shape Fit (light and dark) and the game logos for the home page |
 | `robots.txt`, `sitemap.xml` | Search engine rules and page list (app files under `config/` and `levels/` are kept out of search) |
 | `404.html` | Page shown for a wrong address (not indexed) |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |

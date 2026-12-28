@@ -23,6 +23,8 @@
   --later-text: #7f4a00;
   --art1: #a9c3ff, #dbe6ff;
   --art2: #cfbcfa, #ece4ff;
+  --art-num: #dbe6ff;
+  --when: #6b3f00;
   --c1: #2465c4;
   --c2: #946000;
   --c3: #bd4320;
@@ -54,6 +56,8 @@
   --later-text: #f6c453;
   --art1: #34418a, #1d2450;
   --art2: #584391, #2b2356;
+  --art-num: #2a3566;
+  --when: #f6c453;
   --c1: #6aa8f7;
   --c2: #f6c453;
   --c3: #ff9276;
@@ -95,13 +99,10 @@ nav a:hover { color: var(--text); text-decoration: underline; text-underline-off
 .button { display: inline-block; padding: 13px 24px; border-radius: 14px; background: var(--sun); color: #14182a; font-weight: 700; text-decoration: none; transition: transform 0.15s; }
 .button:hover { transform: translateY(-2px); }
 
-/* ---------- first screen ---------- */
-.hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 56px; padding-top: 48px; padding-bottom: 16px; }
-.hero h1 { margin: 0 0 18px; font-size: clamp(50px, 7vw, 84px); line-height: 1; letter-spacing: -1.5px; color: var(--name); }
-.hero h1 span { display: block; margin-top: 8px; font-size: 0.55em; letter-spacing: -0.5px; color: var(--title); }
-.hero-text p { margin: 0 0 18px; max-width: 520px; font-size: 20px; color: var(--body); }
-.hero-text .company { margin-bottom: 26px; font-size: 17px; }
-.more { font-weight: 600; }
+/* ---------- first lines: who we are ---------- */
+.intro { padding: 56px 0 8px; }
+.intro h1 { margin: 0; max-width: 800px; font-size: clamp(32px, 5vw, 54px); line-height: 1.12; letter-spacing: -1px; color: var(--name); }
+.intro p { margin: 18px 0 0; font-size: 19px; color: var(--body); }
 
 /* Store buttons in our own style: Google and Apple do not allow their icons here. */
 .stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 20px; }
@@ -130,37 +131,49 @@ nav a:hover { color: var(--text); text-decoration: underline; text-underline-off
 
 /* ---------- sections ---------- */
 section { padding: 56px 0; }
-#games { padding-top: 72px; }
-#games, #contact { scroll-margin-top: -40px; }
+#products, #contact { scroll-margin-top: -40px; }
 h2 { margin: 0; font-size: clamp(28px, 4vw, 38px); line-height: 1.2; letter-spacing: -0.4px; }
-/* The games inside the app. */
-.games { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 28px; }
-.game { overflow: hidden; border: 1px solid var(--line); border-radius: 24px; background: var(--panel); }
-.game-art { display: grid; place-items: center; padding: 34px; }
-.game-art.blue { background: linear-gradient(var(--art1)); }
-.game-art.violet { background: linear-gradient(var(--art2)); }
-.game-art img { width: min(100%, 270px); height: auto; padding: 9px; border-radius: 16px; background: var(--board); box-shadow: 0 16px 34px var(--shadow); }
-.game-text { padding: 26px 28px 28px; }
-.game h3 { margin: 12px 0 8px; font-size: 26px; line-height: 1.2; }
-.game-text > p:not(.tag, .when) { margin: 0 0 16px; color: var(--body); }
-.tag { display: inline-block; margin: 0; padding: 4px 12px; border-radius: 20px; background: var(--tag); color: var(--tag-text); font-size: 14px; font-weight: 600; }
-.tag.later { background: var(--later); color: var(--later-text); }
-.game ul { margin: 0; padding: 0; list-style: none; }
-.game li { position: relative; padding: 4px 0 4px 24px; }
-.game li::before { content: ""; position: absolute; left: 2px; top: 13px; width: 9px; height: 9px; border-radius: 3px; background: var(--blue); }
-.game:nth-child(2) li::before { background: #a58be0; }
+.kind { margin: 22px 0 28px; }
+.kind h3 { margin: 0; font-size: 25px; line-height: 1.2; color: var(--title); }
+.kind p { margin: 8px 0 0; max-width: 680px; color: var(--body); }
 
-.game .when { margin: 14px 0 0; font-weight: 600; color: var(--accent); }
+/* One app: what it is, then a box for each game inside it. */
+.app { padding: 40px; border: 1px solid var(--line); border-radius: 32px; background: var(--panel); }
+.app-top { display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 48px; }
+.app h4 { margin: 0 0 16px; font-size: clamp(42px, 5.4vw, 66px); line-height: 1; letter-spacing: -1.2px; color: var(--name); }
+.app h4 span { display: block; margin-top: 8px; font-size: 0.5em; letter-spacing: -0.4px; color: var(--title); }
+.app p { margin: 0; color: var(--body); }
+.app .sub { margin-top: 20px; font-weight: 700; color: var(--text); }
+.steps { margin: 6px 0 0; padding: 0; list-style: none; counter-reset: step; }
+.steps li { position: relative; padding: 6px 0 6px 40px; counter-increment: step; }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: 6px; width: 27px; height: 27px; border-radius: 9px; background: var(--art-num); color: var(--link); font-size: 15px; font-weight: 700; line-height: 27px; text-align: center; }
 
-/* App screenshots: three side by side at every size. */
-.look { display: grid; grid-template-columns: 1fr 1.7fr; align-items: center; gap: 56px; }
-.look p { margin: 14px 0 0; color: var(--body); }
-.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.game { margin-top: 32px; padding: 32px; border-radius: 24px; background: linear-gradient(170deg, var(--art1)); }
+.game.soon { display: grid; grid-template-columns: 1fr var(--shot); align-items: center; gap: 20px 48px; background: linear-gradient(170deg, var(--art2)); }
+.game-head { display: flex; align-items: center; gap: 18px; }
+.game-head img { flex: none; padding: 5px; border-radius: 16px; background: var(--board); }
+.game h5 { margin: 6px 0 0; font-size: 32px; line-height: 1.15; }
+.app .about { margin-top: 16px; max-width: 720px; }
+.app .when { margin-top: 14px; font-weight: 700; color: var(--when); }
+.app .tag { display: inline-block; padding: 3px 12px; border-radius: 20px; background: var(--tag); color: var(--tag-text); font-size: 14px; font-weight: 600; }
+.app .tag.later { background: var(--later); color: var(--later-text); }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0 28px; }
+.facts > div { padding: 20px 22px; border-radius: 18px; background: var(--panel); }
+.facts h6 { margin: 0 0 8px; font-size: 18px; line-height: 1.3; }
+.facts ul { margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; }
+.facts li { position: relative; padding: 5px 0 5px 20px; }
+.facts li::before { content: ""; position: absolute; left: 0; top: 12px; width: 9px; height: 9px; border-radius: 3px; background: var(--blue); }
+.app .links { margin-top: 26px; }
+
+/* App screenshots: the same size in every game box. --shot is the width of one. */
+.game { --gap: 22px; --shot: calc((100% - 3 * var(--gap)) / 4); }
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap); }
+.soon .shots { grid-template-columns: 1fr; }
 .shots figure { margin: 0; }
 .shots img { display: block; width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--edge); }
-.shots a { display: block; border-radius: 20px; cursor: zoom-in; transition: transform 0.15s; }
+.shots a { display: block; border-radius: 20px; box-shadow: 0 14px 30px var(--shadow); cursor: zoom-in; transition: transform 0.15s; }
 .shots a:hover { transform: translateY(-4px); }
-.shots figcaption { margin-top: 10px; text-align: center; font-size: 15px; color: var(--body); }
+.shots figcaption { margin-top: 12px; text-align: center; font-size: 15px; line-height: 1.35; color: var(--body); }
 
 /* Full-size screenshot popup (gallery.js). */
 .viewing { overflow: hidden; }
@@ -217,25 +230,37 @@ footer a { color: var(--muted); }
 .doc .meta { color: var(--muted); margin-bottom: 24px; }
 
 @media (max-width: 900px) {
-  .hero .wrap { gap: 28px; padding-top: 36px; }
+  .intro { padding-top: 40px; }
+  .app { padding: 28px; }
+  .app-top { gap: 28px; }
   .stage { border-radius: 30px; }
   .stage img { border-width: 5px; border-radius: 26px; }
-  .look { grid-template-columns: 1fr; gap: 28px; }
+  .game { padding: 26px; }
+  .facts { grid-template-columns: 1fr; gap: 12px; }
+  .game { --gap: 14px; }
 }
 @media (max-width: 680px) {
-  .hero .wrap { grid-template-columns: 1fr; padding-top: 28px; }
+  .wrap { padding: 0 18px; }
+  .intro { padding-top: 30px; }
+  .intro p { font-size: 17px; }
+  section { padding: 36px 0; }
+  #products, #contact { scroll-margin-top: -14px; }
+  .app { padding: 22px 14px 24px; border-radius: 26px; }
+  .app-top { grid-template-columns: 1fr; }
+  .app-text { padding: 0 6px; }
   .stage { aspect-ratio: 1.12; }
-  .hero-text p { font-size: 18px; }
-  .hero-text .company { margin-bottom: 20px; font-size: 16px; }
-  section { padding: 40px 0; }
-  #games { padding-top: 48px; }
-  .games { grid-template-columns: 1fr; }
-  .game-art { padding: 22px; }
-  .game-art img { width: 200px; }
-  .game-text { padding: 20px 22px 24px; }
-  .shots { gap: 10px; }
-  .shots img, .shots a { border-radius: 12px; }
-  .shots figcaption { font-size: 14px; line-height: 1.3; }
+  .game { margin-top: 24px; padding: 20px 16px 22px; }
+  .game.soon { grid-template-columns: 1fr; }
+  .game-head { gap: 14px; }
+  .game-head img { width: 72px; height: 72px; }
+  .game h5 { font-size: 28px; }
+  .facts > div { padding: 16px 18px; }
+  .game { --shot: calc((100% - var(--gap)) / 2); }
+  .shots { grid-template-columns: repeat(2, 1fr); row-gap: 18px; }
+  .soon .shots { width: var(--shot); margin: 0 auto; }
+  .shots img, .shots a { border-radius: 14px; }
+  .shots figcaption { font-size: 14px; }
+  .app .links { padding: 0 6px; }
   .hello { padding: 28px 24px; }
 }
 @media (max-width: 480px) {
